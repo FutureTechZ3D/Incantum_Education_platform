@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-12-04T08:06:17.269467+00:00",
+  "total_unique_urls": 699,
+  "manifests": {
+    "programming_websites.json": {
+      "records": 179,
+      "duplicates_removed": 4
+    },
+    "aptitude_websites.json": {
+      "records": 100,
+      "duplicates_removed": 9
+    },
+    "youtube_playlists.json": {
+      "records": 243,
+      "duplicates_removed": 1
+    },
+    "instagram_posts.json": {
+      "records": 97,
+      "duplicates_removed": 1
+    },
+    "notes_and_handbooks.json": {
+      "records": 4,
+      "duplicates_removed": 3
+    },
+    "github_repositories.json": {
+      "records": 4,
+      "duplicates_removed": 0
+    },
+    "video_course_platforms.json": {
+      "records": 4,
+      "duplicates_removed": 0
+    },
+    "dsa_visualizers.json": {
+      "records": 3,
+      "duplicates_removed": 0
+    },
+    "local_bookmarks.json": {
+      "records": 65,
+      "duplicates_removed": 3
+    }
+  }
+}

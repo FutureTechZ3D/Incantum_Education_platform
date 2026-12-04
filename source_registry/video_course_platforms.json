@@ -1,0 +1,126 @@
+{
+  "manifest_version": "1.0.0",
+  "category": "video_courses",
+  "source_file": "education platform,.md",
+  "generated_at": "2026-12-04T08:06:17.269467+00:00",
+  "record_count": 4,
+  "duplicates_removed": 0,
+  "records": [
+    {
+      "source_id": "SRC-VIDE-10722B3EA7E9",
+      "source_file": "education platform,.md",
+      "category": "video_courses",
+      "source_type": "website",
+      "domain": "coursera.org",
+      "canonical_url": "https://www.coursera.org/",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "metadata_only",
+      "permission_scope": "metadata_only",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-VIDE-2E98D4B3ECF1",
+      "source_file": "education platform,.md",
+      "category": "video_courses",
+      "source_type": "website",
+      "domain": "udemy.com",
+      "canonical_url": "https://www.udemy.com/",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "metadata_only",
+      "permission_scope": "metadata_only",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-VIDE-53808E116777",
+      "source_file": "education platform,.md",
+      "category": "video_courses",
+      "source_type": "website",
+      "domain": "deeplearning.ai",
+      "canonical_url": "https://www.deeplearning.ai/courses",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "metadata_only",
+      "permission_scope": "metadata_only",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-VIDE-C363377E69F0",
+      "source_file": "education platform,.md",
+      "category": "video_courses",
+      "source_type": "website",
+      "domain": "nptel.ac.in",
+      "canonical_url": "https://nptel.ac.in/",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "metadata_only",
+      "permission_scope": "metadata_only",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    }
+  ]
+}

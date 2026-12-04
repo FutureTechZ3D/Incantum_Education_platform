@@ -1,0 +1,23 @@
+{
+  "topic_path": "01_Computer_Science/03_Computer_Fundamentals/01_Digital_Logic_and_Circuits/05_Combinational_Circuits",
+  "domain": "01_Computer_Science",
+  "subject": "03_Computer_Fundamentals",
+  "topic": "01_Digital_Logic_and_Circuits",
+  "subtopic": "05_Combinational_Circuits",
+  "languages": [
+    "en",
+    "ta"
+  ],
+  "status": "initialized",
+  "artifacts": {
+    "lessons_count": 0,
+    "code_examples_count": 0,
+    "equations_count": 0,
+    "diagrams_count": 0,
+    "questions_count": 0,
+    "video_transcripts_count": 0,
+    "instagram_notes_count": 0,
+    "visual_prompts_count": 0
+  },
+  "created_at": "2026-12-04T08:05:31.023423+00:00"
+}

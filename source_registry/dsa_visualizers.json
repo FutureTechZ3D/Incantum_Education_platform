@@ -1,0 +1,97 @@
+{
+  "manifest_version": "1.0.0",
+  "category": "dsa_visualization",
+  "source_file": "data structure visualization.md",
+  "generated_at": "2026-12-04T08:06:17.269467+00:00",
+  "record_count": 3,
+  "duplicates_removed": 0,
+  "records": [
+    {
+      "source_id": "SRC-DSA_-0A196DB34094",
+      "source_file": "data structure visualization.md",
+      "category": "dsa_visualization",
+      "source_type": "website",
+      "domain": "visualgo.net",
+      "canonical_url": "https://visualgo.net/",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "metadata_only",
+      "permission_scope": "metadata_only",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-DSA_-394E630EC969",
+      "source_file": "data structure visualization.md",
+      "category": "dsa_visualization",
+      "source_type": "website",
+      "domain": "algorithm-visualizer.org",
+      "canonical_url": "https://algorithm-visualizer.org/",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "metadata_only",
+      "permission_scope": "metadata_only",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-DSA_-1B6A399DEC99",
+      "source_file": "data structure visualization.md",
+      "category": "dsa_visualization",
+      "source_type": "website",
+      "domain": "cs.usfca.edu",
+      "canonical_url": "https://www.cs.usfca.edu/~galles/visualization/Algorithms.html",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "metadata_only",
+      "permission_scope": "metadata_only",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    }
+  ]
+}

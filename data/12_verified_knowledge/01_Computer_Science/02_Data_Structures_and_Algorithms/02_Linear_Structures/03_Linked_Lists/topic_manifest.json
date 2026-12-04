@@ -1,0 +1,23 @@
+{
+  "topic_path": "01_Computer_Science/02_Data_Structures_and_Algorithms/02_Linear_Structures/03_Linked_Lists",
+  "domain": "01_Computer_Science",
+  "subject": "02_Data_Structures_and_Algorithms",
+  "topic": "02_Linear_Structures",
+  "subtopic": "03_Linked_Lists",
+  "languages": [
+    "en",
+    "ta"
+  ],
+  "status": "initialized",
+  "artifacts": {
+    "lessons_count": 0,
+    "code_examples_count": 0,
+    "equations_count": 0,
+    "diagrams_count": 0,
+    "questions_count": 0,
+    "video_transcripts_count": 0,
+    "instagram_notes_count": 0,
+    "visual_prompts_count": 0
+  },
+  "created_at": "2026-12-04T08:05:31.006256+00:00"
+}

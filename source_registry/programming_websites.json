@@ -1,0 +1,5201 @@
+{
+  "manifest_version": "1.0.0",
+  "category": "programming",
+  "source_file": "Programming websites.md",
+  "generated_at": "2026-12-04T08:06:17.269467+00:00",
+  "record_count": 179,
+  "duplicates_removed": 4,
+  "records": [
+    {
+      "source_id": "SRC-PROG-EEFB2E5EC026",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "geeksforgeeks.org",
+      "canonical_url": "https://www.geeksforgeeks.org/",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-89B6675EFCD9",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "geeksforgeeks.org",
+      "canonical_url": "https://www.geeksforgeeks.org/dsa/dsa-tutorial-learn-data-structures-and-algorithms",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-1D0E8288C107",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "geeksforgeeks.org",
+      "canonical_url": "https://www.geeksforgeeks.org/web-tech/web-technology",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-4637EEE4099F",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "geeksforgeeks.org",
+      "canonical_url": "https://www.geeksforgeeks.org/machine-learning/ai-ml-and-data-science-tutorial-learn-ai-ml-and-data-science",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-F4D0C85CF1EE",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "geeksforgeeks.org",
+      "canonical_url": "https://www.geeksforgeeks.org/machine-learning/machine-learning-tutorial",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-1D9EAF4DE209",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "geeksforgeeks.org",
+      "canonical_url": "https://www.geeksforgeeks.org/python/python-programming-language-tutorial",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-24AB15A99D96",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "geeksforgeeks.org",
+      "canonical_url": "https://www.geeksforgeeks.org/java/java",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-46E03C336F92",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "geeksforgeeks.org",
+      "canonical_url": "https://www.geeksforgeeks.org/system-design/system-design-tutorial",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-013AD87DC085",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "geeksforgeeks.org",
+      "canonical_url": "https://www.geeksforgeeks.org/devops/devops-tutorial",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-C688B992F277",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "geeksforgeeks.org",
+      "canonical_url": "https://www.geeksforgeeks.org/tutorials/programming-language-tutorials",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-87DB0D602591",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "geeksforgeeks.org",
+      "canonical_url": "https://www.geeksforgeeks.org/tutorials/articles-on-computer-science-subjects-gq",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-132775A1D4AF",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "geeksforgeeks.org",
+      "canonical_url": "https://www.geeksforgeeks.org/dsa/geeksforgeeks-practice-best-online-coding-platform",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-DC74D5E11649",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "geeksforgeeks.org",
+      "canonical_url": "https://www.geeksforgeeks.org/interview-experiences/company-interview-corner",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-B5287306520C",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "geeksforgeeks.org",
+      "canonical_url": "https://www.geeksforgeeks.org/sql/guide-to-databases",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-19BCC5C14F51",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "geeksforgeeks.org",
+      "canonical_url": "https://www.geeksforgeeks.org/websites-apps/software-and-tools-a-to-z-list",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-17871A115D6E",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "geeksforgeeks.org",
+      "canonical_url": "https://www.geeksforgeeks.org/javascript/javascript-tutorial",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-954D0049E424",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "geeksforgeeks.org",
+      "canonical_url": "https://www.geeksforgeeks.org/data-science/data-science-for-beginners",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-F3B4C8F8E52A",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "geeksforgeeks.org",
+      "canonical_url": "https://www.geeksforgeeks.org/linux-unix/linux-tutorial",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-42D61FF2D2D4",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-C80501EE6C53",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/html/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-1494F42C89A6",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/css/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-FB0D85B454F9",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/js/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-AD7C4C83CEC0",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/sql/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-4BD779BE9E65",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/python/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-8E65B428C3F5",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/java/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-528E2E6DDAC1",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/c/index.php",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-929FC5EBEB17",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/cpp/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-8D96FB96141A",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/cs/index.php",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-EF631FA6C54D",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/php/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-B8B540A41807",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/react/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-A7706CD175F2",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/mysql/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-D66F921BD881",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/excel/index.php",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-3D6FC9939A01",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/dsa/index.php",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-A6937708A6C0",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/w3css/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-5F969F51A1A9",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/bootstrap/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-1C3DEFCFD32C",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/bootstrap4/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-A947B79E62DF",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/bootstrap5/index.php",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-484C8CD9E3C4",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/nodejs/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-77A754B59B5F",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/typescript/index.php",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-6DE5A8702DC9",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/django/index.php",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-6D64638C11DF",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/postgresql/index.php",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-78AC58DB147B",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/jquery/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-D2C0472D49FF",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/xml/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-851F08028C83",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/python/numpy/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-2E04AF031FED",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/python/pandas/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-F4F376ADA430",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/howto/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-D0528C8BA416",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/angular/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-0C18181853F0",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/angularjs/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-A46F466C9ECB",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/git/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-628AE9E0ED2F",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/mongodb/index.php",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-854C2B59DF0A",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/asp/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-C9BBE7DC232B",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/ai/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-DEB5AE049FC9",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/r/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-CB69A22DA292",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/go/index.php",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-ACCFCC374BE1",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/kotlin/index.php",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-8C88464C9B98",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/swift/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-B49D7B40F0CD",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/sass/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-69E43E52DB1F",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/vue/index.php",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-A646F242673D",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/gen_ai/index.php",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-88A84F578D76",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/python/scipy/index.php",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-B9DE6C62883A",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/cybersecurity/index.php",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-1889E50525BA",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/aws/index.php",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-670BB7BBB676",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/datascience/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-E9ABF5EF8A02",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/programming/index.php",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-94EAC45E1D9D",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/htmlcss/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-1962CD482BB5",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/bash/index.php",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-2FB432EDDE71",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/rust/index.php",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-4B429B11B297",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/tools/index.php",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-BD5E55D08696",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/colors/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-10A206D87C78",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/graphics/canvas_intro.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-84C1DCF2100C",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/appml/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-3BE56B1CA3A6",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/js/js_json_intro.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-5ED5A2F2DAB2",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/icons/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-E7E21B33CD4A",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/graphics/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-D4A2866B4213",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/w3js/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-73C33F1F1E9A",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/css/css_rwd_intro.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-97BE82A9E1ED",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/graphics/svg_intro.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-0F9CA08DDE59",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/js/js_ajax_intro.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-A5656BCF60AF",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/gen_ai/chatgpt-3-5/index.php",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-D58F4748A08F",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/gen_ai/chatgpt-4/index.php",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-ECA8DFA6EDA8",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/gen_ai/bard/index.php",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-BC81524B471F",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/python/python_ml_getting_started.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-A5A213C5DB95",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/python/matplotlib_intro.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-814EF575F062",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/charsets/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-AA2958FE059A",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/nodejs/nodejs_raspberrypi.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-6B625250456F",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/accessibility/index.php",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-1FCAAA945E28",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/codegame/index.html",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-16ED0A3BF573",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "campus.w3schools.com",
+      "canonical_url": "https://campus.w3schools.com/pages/newsletter",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-B09B23FC727E",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/spaces/index.php",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-C93F563EBF57",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/tryit/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-EF73E09B37FF",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/typingspeed/default.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-797EBE9EE52C",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/w3css/w3css_templates.asp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-AEC2FE40B19B",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "codecademy.com",
+      "canonical_url": "https://www.codecademy.com/",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-ADA890E72935",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "coddy.tech",
+      "canonical_url": "https://coddy.tech/",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-129338717766",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "tutorialspoint.com",
+      "canonical_url": "https://www.tutorialspoint.com/",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-5D8D460634DE",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "tutorialspoint.com",
+      "canonical_url": "https://www.tutorialspoint.com/top-categories.htm",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-4EB2BFCA572F",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "tutorialspoint.com",
+      "canonical_url": "https://www.tutorialspoint.com/whiteboard.htm",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-BA6A3B7CA50C",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "tutorialspoint.com",
+      "canonical_url": "https://www.tutorialspoint.com/practice/index.htm",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-CCC4B3AEE46C",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "tutorialspoint.com",
+      "canonical_url": "https://www.tutorialspoint.com/online_graphing_calculator.htm",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-A085514E16DF",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "tutorialspoint.com",
+      "canonical_url": "https://www.tutorialspoint.com/compilers/index.htm",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-60F9D664F52E",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "tutorialspoint.com",
+      "canonical_url": "https://www.tutorialspoint.com/online_dev_tools.htm",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-61CD037CDCAD",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "programiz.com",
+      "canonical_url": "https://www.programiz.com/",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-3336BD10F606",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "tutorialsteacher.com",
+      "canonical_url": "https://www.tutorialsteacher.com/",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-92026A95DFBE",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "tutorialsteacher.com",
+      "canonical_url": "https://www.tutorialsteacher.com/csharp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-1C8B4D0ABCD7",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "tutorialsteacher.com",
+      "canonical_url": "https://www.tutorialsteacher.com/core",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-54854B994AF6",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "tutorialsteacher.com",
+      "canonical_url": "https://www.tutorialsteacher.com/webapi",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-46D2201B6CD0",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "tutorialsteacher.com",
+      "canonical_url": "https://www.tutorialsteacher.com/javascript",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-F6EB0F30D445",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "tutorialsteacher.com",
+      "canonical_url": "https://www.tutorialsteacher.com/nodejs",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-079E6697966A",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "tutorialsteacher.com",
+      "canonical_url": "https://www.tutorialsteacher.com/typescript",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-03C4044B9483",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "tutorialsteacher.com",
+      "canonical_url": "https://www.tutorialsteacher.com/angular",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-5DB1E3F5E071",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "tutorialsteacher.com",
+      "canonical_url": "https://www.tutorialsteacher.com/https",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-9C7607FDB225",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "tutorialsteacher.com",
+      "canonical_url": "https://www.tutorialsteacher.com/sass",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-75D681DAA131",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "tutorialsteacher.com",
+      "canonical_url": "https://www.tutorialsteacher.com/sql",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-6C589310C961",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "tutorialsteacher.com",
+      "canonical_url": "https://www.tutorialsteacher.com/sqlserver",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-46B7359E5788",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "tutorialsteacher.com",
+      "canonical_url": "https://www.tutorialsteacher.com/mongodb",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-C796E63852D9",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "tutorialsteacher.com",
+      "canonical_url": "https://www.tutorialsteacher.com/postgresql",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-BDB0BDD9C47F",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-FA91124E2F98",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/build-consume-and-document-a-rest-api",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-9A23605804F7",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/how-to-build-an-ai-chatbot-with-redis-python-and-gpt",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-74D57A2F90DB",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/learn-typescript-with-react-handbook",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-AE5D75CA0EC0",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/how-to-build-scalable-access-control-for-your-web-app",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-39FDD6F9DA1A",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/the-php-handbook",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-D7999DC5329C",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/learn-linux-for-beginners-book-basic-to-advanced",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-E1FFE5E38E29",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/learn-continuous-integration-delivery-and-deployment",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-CEF3A11DD59A",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/learn-golang-handbook",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-AE0E4CDB3B3B",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/get-started-with-nodejs",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-28B450F28D6C",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/how-to-use-classes-in-javascript-handbook",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-2EF4EBCC68EA",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/the-express-handbook",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-2B92D133A0BC",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/clustering-in-python-a-machine-learning-handbook",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-EF075A2A5E79",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/what-is-programming-tutorial-for-beginners",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-D1CD03BB4057",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/become-a-full-stack-developer-and-get-a-job",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-26DE6BBBFB44",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/how-to-write-clean-code",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-437ABFAEA816",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/learn-javascript-for-beginners",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-28BBDF5EC4EC",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/command-line-for-beginners",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-8457C3EB6ED0",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/rest-api-design-best-practices-build-a-rest-api",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-43CA1E5724F2",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/the-java-handbook",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-9740FF2BDE8D",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/react-for-beginners-handbook",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-5C1AC6D5FAA3",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/the-python-handbook",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-24DB14F73E60",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/build-crud-operations-with-dotnet-core-handbook",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-9869FCE25424",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/front-end-javascript-development-react-angular-vue-compared",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-52649100B87B",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/an-introduction-to-software-architecture-patterns",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-526EC0F97233",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/python-code-examples-sample-script-coding-tutorial-for-beginners",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-4D145AE42359",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/learn-to-code-book",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-401C61F238D8",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/learn-python-for-javascript-developers-handbook",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-172E867B7A50",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "theodinproject.com",
+      "canonical_url": "https://www.theodinproject.com/",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-9D117F337262",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "theodinproject.com",
+      "canonical_url": "https://www.theodinproject.com/paths/full-stack-javascript/courses/advanced-html-and-css",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-EE391053A538",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "theodinproject.com",
+      "canonical_url": "https://www.theodinproject.com/paths/full-stack-ruby-on-rails/courses/databases",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-13A4A535D10B",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "theodinproject.com",
+      "canonical_url": "https://www.theodinproject.com/paths/full-stack-javascript/courses/react",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-1866BB74B596",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "theodinproject.com",
+      "canonical_url": "https://www.theodinproject.com/paths/full-stack-ruby-on-rails/courses/ruby-on-rails",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-B40F973C05E7",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "theodinproject.com",
+      "canonical_url": "https://www.theodinproject.com/paths/full-stack-javascript/courses/getting-hired",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-1E7A93DD40D3",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "theodinproject.com",
+      "canonical_url": "https://www.theodinproject.com/paths/full-stack-javascript/courses/javascript",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-EA39A6FEC78B",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "theodinproject.com",
+      "canonical_url": "https://www.theodinproject.com/paths/full-stack-javascript/courses/intermediate-html-and-css",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-B0F09F7F6A35",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "theodinproject.com",
+      "canonical_url": "https://www.theodinproject.com/paths/full-stack-javascript/courses/nodejs",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-98647B0A1F63",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "theodinproject.com",
+      "canonical_url": "https://www.theodinproject.com/paths/full-stack-ruby-on-rails/courses/ruby",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-D801997B6DE3",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "theodinproject.com",
+      "canonical_url": "https://www.theodinproject.com/paths/full-stack-javascript",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-9118818A7CBB",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "theodinproject.com",
+      "canonical_url": "https://www.theodinproject.com/paths/full-stack-ruby-on-rails",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-B4B027088B11",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "pll.harvard.edu",
+      "canonical_url": "https://pll.harvard.edu/",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-BDB10DF45CF9",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "pll.harvard.edu",
+      "canonical_url": "https://pll.harvard.edu/course/cs50s-introduction-programming-python",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-272B2FAA23FE",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "pll.harvard.edu",
+      "canonical_url": "https://pll.harvard.edu/course/cs50s-introduction-artificial-intelligence-python",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-D087FDAEF62E",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "pll.harvard.edu",
+      "canonical_url": "https://pll.harvard.edu/subject/data-visualization",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-91B89DF505E1",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "pll.harvard.edu",
+      "canonical_url": "https://pll.harvard.edu/subject/data-analysis",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-0918205AF550",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "pll.harvard.edu",
+      "canonical_url": "https://pll.harvard.edu/subject/business-development",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-A4B4BDC234C2",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "pll.harvard.edu",
+      "canonical_url": "https://pll.harvard.edu/subject/finance",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-DEF29EF04B2E",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "pll.harvard.edu",
+      "canonical_url": "https://pll.harvard.edu/subject/finance-0",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-67D9BAE8BEEF",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "pll.harvard.edu",
+      "canonical_url": "https://pll.harvard.edu/subject/leadership",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-3A7AAF165511",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "pll.harvard.edu",
+      "canonical_url": "https://pll.harvard.edu/subject/public-health",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-9B899DD49CDC",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "pll.harvard.edu",
+      "canonical_url": "https://pll.harvard.edu/subject/business-analysis",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-68031AD76B07",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "pll.harvard.edu",
+      "canonical_url": "https://pll.harvard.edu/subject/general",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-B6EF7A2415C5",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "pll.harvard.edu",
+      "canonical_url": "https://pll.harvard.edu/subject/professional-development",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-29B5FF347AE1",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "pll.harvard.edu",
+      "canonical_url": "https://pll.harvard.edu/subject/data-science-tools",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-FCCEDC46F33E",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "pll.harvard.edu",
+      "canonical_url": "https://pll.harvard.edu/subject/business",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-73FB43AA9F45",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "pll.harvard.edu",
+      "canonical_url": "https://pll.harvard.edu/subject/social-science",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-351306F992D7",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "pll.harvard.edu",
+      "canonical_url": "https://pll.harvard.edu/subject/data-science-0",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-40D7427EDE66",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "pll.harvard.edu",
+      "canonical_url": "https://pll.harvard.edu/subject/entrepreneurship",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-34F2B632FCDB",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "pll.harvard.edu",
+      "canonical_url": "https://pll.harvard.edu/subject/healthcare",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-D21C13424AC1",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "pll.harvard.edu",
+      "canonical_url": "https://pll.harvard.edu/subject/health",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-3826F1725C30",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "pll.harvard.edu",
+      "canonical_url": "https://pll.harvard.edu/subject/healthcare-0",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-DE8F92CAA630",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "pll.harvard.edu",
+      "canonical_url": "https://pll.harvard.edu/subject/data-science",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-PROG-5ECB41CD3F9B",
+      "source_file": "Programming websites.md",
+      "category": "programming",
+      "source_type": "website",
+      "domain": "pll.harvard.edu",
+      "canonical_url": "https://pll.harvard.edu/subject/self-improvement",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_tutorial",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    }
+  ]
+}

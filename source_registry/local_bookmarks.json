@@ -1,0 +1,1960 @@
+{
+  "manifest_version": "1.0.0",
+  "category": "bookmarks_mixed",
+  "source_file": "idea/bookmarks_17_11_2026.html",
+  "generated_at": "2026-12-04T08:06:17.269467+00:00",
+  "record_count": 65,
+  "duplicates_removed": 3,
+  "records": [
+    {
+      "source_id": "SRC-BOOK-7A491E072B4A",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "github.com",
+      "canonical_url": "https://github.com/GH05TCREW/pentestagent",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-CC3EEDD955EC",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "github.com",
+      "canonical_url": "https://github.com/KeygraphHQ/shannon",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-562AFE04BB91",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "github.com",
+      "canonical_url": "https://github.com/aliasrobotics/cai",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-34A4B761BDF0",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "github.com",
+      "canonical_url": "https://github.com/ultraworkers/claw-code",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-6CD2FF5DAAA5",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "discord.gg",
+      "canonical_url": "https://discord.gg/5TUQKqFWd",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-9F31A4E88B9D",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "github.com",
+      "canonical_url": "https://github.com/Incredible-Hacker/Incredible-Hacker",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-BC3D2282027A",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "github.com",
+      "canonical_url": "https://github.com/Incredible-Hacker/stegox",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-C75FEAB1B653",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "github.com",
+      "canonical_url": "https://github.com/Incredible-Hacker/world-osint/tree/main",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-37E4B40B1DBF",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "github.com",
+      "canonical_url": "https://github.com/Incredible-Hacker/TBomb2.0",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-DD6961224923",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "github.com",
+      "canonical_url": "https://github.com/Incredible-Hacker/ip-hunt",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-049309E2DF0E",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "github.com",
+      "canonical_url": "https://github.com/r0oth3x49/udemy-dl",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-52305764CBFA",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "github.com",
+      "canonical_url": "https://github.com/psychohackers/PhantomDroid",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-7F45A47B0EE0",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "github.com",
+      "canonical_url": "https://github.com/m-awadi/phantom-droid",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-E7B72338F155",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "3dsmodelfree.com",
+      "canonical_url": "https://3dsmodelfree.com/free-download/car-3dsmax-model-71",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-EB2D89705FD0",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "github.com",
+      "canonical_url": "https://github.com/hahwul/WebHackersWeapons",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-D61F45F96D5C",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "freetamilebooks.com",
+      "canonical_url": "https://freetamilebooks.com/genres/%E0%AE%85%E0%AE%B1%E0%AE%BF%E0%AE%B5%E0%AE%BF%E0%AE%AF%E0%AE%B2%E0%AF%8D",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-8E1B5BE3A54B",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "github.com",
+      "canonical_url": "https://github.com/EbookFoundation/free-programming-books/blob/main/courses/free-courses-ta.md",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-DBD45278F9DC",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "github.com",
+      "canonical_url": "https://github.com/openwrt/luci",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-C3953825F388",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "harvest-english-1be.notion.site",
+      "canonical_url": "https://harvest-english-1be.notion.site/Top-10-Trending-Courses-in-2025-Class-Central-Playbook-Guide-2a6474fce166809aab35ee53840b9ef5",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-0F7A72DF9DC2",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "youtube.com",
+      "canonical_url": "https://www.youtube.com/watch?v=CBYHwZcbD-s&list=PLZPZq0r_RZOO_wKfxdnAb9BgnffGtIHjR",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-0F789416E115",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "youtube.com",
+      "canonical_url": "https://www.youtube.com/watch?v=xTtL8E4LzTQ&list=PLZPZq0r_RZON03iKBjYOsOKr1-TD7z2lH",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-C5333FCDBEB6",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "youtube.com",
+      "canonical_url": "https://www.youtube.com/watch?v=CgkZ7MvWUAA&list=PLZPZq0r_RZOPP5Yjt6IqgytMRY5uLt4y3",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-60B6FFA4B1F3",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "youtube.com",
+      "canonical_url": "https://www.youtube.com/watch?v=2608S3IF6lY",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-DBAE2D0204AA",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "youtube.com",
+      "canonical_url": "https://www.youtube.com/",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-61EAC8B2164F",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "youtube.com",
+      "canonical_url": "https://www.youtube.com/watch?v=q6z_UCBM5Ek",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-940E0D1E0B98",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "youtube.com",
+      "canonical_url": "https://www.youtube.com/watch?v=XQZtmNPTXyU",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-E6F41115E4AC",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "youtube.com",
+      "canonical_url": "https://www.youtube.com/watch?v=lLoJHifWTRw",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-476F7F1E8E02",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "youtube.com",
+      "canonical_url": "https://www.youtube.com/watch?v=vA5TTz6BXhY",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-6F8324F6A4BC",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "youtube.com",
+      "canonical_url": "https://www.youtube.com/watch?v=B7GM6F3BP6A",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-3CE0AD87A7A7",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/learn-how-to-use-git-and-github-a-beginner-friendly-handbook",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-41E72F257B81",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "geeksforgeeks.org",
+      "canonical_url": "https://www.geeksforgeeks.org/blogs/ultimate-guide-git-github",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-C1DB198C3A8D",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "deeplearning.ai",
+      "canonical_url": "https://www.deeplearning.ai/",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-8841DEF09F7A",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "youtube.com",
+      "canonical_url": "https://www.youtube.com/watch?v=tsQuNWeuiAQ",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-FDB7A086ACD5",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "simplilearn.com",
+      "canonical_url": "https://www.simplilearn.com/ai-engineer-course/application-form?application_type=online&product_id=500&auh=c2FuamF5YXNob2tydGNAZ21haWwuY29tLCs5MS05ODQyMTI0MjQ4LHNhbmpheWt1bWFy&lead_id=1792392022494_sanj_9031&cohort_id=null",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-FA103DF8979F",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "youtube.com",
+      "canonical_url": "https://www.youtube.com/watch?v=eERZ6ttB_uc",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-377127594D88",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "youtube.com",
+      "canonical_url": "https://www.youtube.com/watch?v=68FcZUpgC7w",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-91759636FCB2",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "youtube.com",
+      "canonical_url": "https://www.youtube.com/watch?v=qUHyCjOo8Z8",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-FEAB3FDCE7A9",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "youtube.com",
+      "canonical_url": "https://www.youtube.com/watch?v=lTShc8zK3WU",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-0C56CD325AE0",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "youtube.com",
+      "canonical_url": "https://www.youtube.com/watch?v=Zy7EXDONlTY",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-23F66A7F5056",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "youtube.com",
+      "canonical_url": "https://www.youtube.com/watch?v=Zo4VpTSelUE",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-73B5EBF78942",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "youtube.com",
+      "canonical_url": "https://www.youtube.com/watch?v=mOfWjc3SP6A",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-49FA08FAEFA3",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/programming/prog_if.php",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-DA60332C1927",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "pixelgui.com",
+      "canonical_url": "https://pixelgui.com/",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-7A2A4E6244FE",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "medium.com",
+      "canonical_url": "https://medium.com/@shreyanshagarwal2022/mastering-data-structures-and-algorithms-dsa-in-python-a-complete-guide-d12a31fb75eb",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-5447A47212DE",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "docs.python.org",
+      "canonical_url": "https://docs.python.org/3/tutorial/datastructures.html",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-4B36D233D122",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "docs.python.org",
+      "canonical_url": "https://docs.python.org/3/library/collections.html",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-7321955E15F8",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "medium.com",
+      "canonical_url": "https://medium.com/@shreyanshagarwal2022/basics-of-digital-image-processing-c19de3d0fa0c",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-5488A81E6A11",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "medium.com",
+      "canonical_url": "https://medium.com/@shreyanshagarwal2022/what-you-need-to-know-before-taking-nptel-dsa-in-python-i-completed-it-without-certificate-22a37634b52f",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-025B27BE6F7B",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "cmi.ac.in",
+      "canonical_url": "https://www.cmi.ac.in/~madhavan/courses/python2022",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-DB8227B78832",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "nptel.ac.in",
+      "canonical_url": "https://nptel.ac.in/courses/106106131",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-9A28C942A577",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/learn-algorithms-and-data-structures-in-python",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-D5E36755BE4E",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "medium.com",
+      "canonical_url": "https://medium.com/@shreyanshagarwal2022/a-complete-guide-to-learn-pointers-in-c-14eaae56d68e",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-D4777C31F2F8",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "medium.com",
+      "canonical_url": "https://medium.com/@shreyanshagarwal2022/introduction-to-grpc-in-python-a-hands-on-guide-to-modern-client-server-communication-7ed763be338f",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-DA0FD280C7B9",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "w3schools.com",
+      "canonical_url": "https://www.w3schools.com/bash",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-C72B998F15D8",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/bash-scripting-tutorial-linux-shell-script-and-command-line-for-beginners",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-ADA65490FE3A",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "opensource.com",
+      "canonical_url": "https://opensource.com/resources/what-bash",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-C15A19B1AD4A",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "educative.io",
+      "canonical_url": "https://www.educative.io/blog/bash-shell-command-cheat-sheet",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-9A700515EB7E",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "youtube.com",
+      "canonical_url": "https://www.youtube.com/watch?v=Sx9zG7wa4FA",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-49FC4143D33E",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "youtube.com",
+      "canonical_url": "https://www.youtube.com/watch?v=ePWxJmorm9w",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-E7507CA584B9",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "youtube.com",
+      "canonical_url": "https://www.youtube.com/watch?v=IaJ_AIolIGI",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-20ED3CB2D8E0",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "youtube.com",
+      "canonical_url": "https://www.youtube.com/watch?v=1MagekwDLmo",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-B36CABE6325D",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "youtube.com",
+      "canonical_url": "https://www.youtube.com/watch?v=EfMkvqusAqc",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-861A05DDC366",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "youtube.com",
+      "canonical_url": "https://www.youtube.com/watch?v=wYpgQCqo8u8",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-10E158BAF532",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "mca.gov.in",
+      "canonical_url": "https://www.mca.gov.in/content/mca/global/en/home.html",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-BOOK-5E3F020837B4",
+      "source_file": "idea/bookmarks_17_11_2026.html",
+      "category": "bookmarks_mixed",
+      "source_type": "mixed",
+      "domain": "search.brave.com",
+      "canonical_url": "https://search.brave.com/search?q=why+tan+number+is+used&source=desktop&conversation=09be17c2bc87146fc93da7332f040b3af3df",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "auto_routed",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    }
+  ]
+}

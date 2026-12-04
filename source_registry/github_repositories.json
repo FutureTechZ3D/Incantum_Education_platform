@@ -1,0 +1,130 @@
+{
+  "manifest_version": "1.0.0",
+  "category": "github_repos",
+  "source_file": "github notes.md",
+  "generated_at": "2026-12-04T08:06:17.269467+00:00",
+  "record_count": 4,
+  "duplicates_removed": 0,
+  "records": [
+    {
+      "source_id": "SRC-GITH-80C4745FEC8D",
+      "source_file": "github notes.md",
+      "category": "github_repos",
+      "source_type": "github",
+      "domain": "github.com",
+      "canonical_url": "https://github.com/Developer-Y/free-technical-ebooks",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "github_api_ast",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-GITH-375387F5F649",
+      "source_file": "github notes.md",
+      "category": "github_repos",
+      "source_type": "github",
+      "domain": "github.com",
+      "canonical_url": "https://github.com/EbookFoundation/free-programming-books/tree/main",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "github_api_ast",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-GITH-2E957354A51A",
+      "source_file": "github notes.md",
+      "category": "github_repos",
+      "source_type": "github",
+      "domain": "github.com",
+      "canonical_url": "https://github.com/mytechnotalent/Reverse-Engineering",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "github_api_ast",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-GITH-458C04CD04CA",
+      "source_file": "github notes.md",
+      "category": "github_repos",
+      "source_type": "github",
+      "domain": "github.com",
+      "canonical_url": "https://github.com/morluto/rea",
+      "supported_languages": [
+        "en",
+        "ta"
+      ],
+      "extraction_profile": "github_api_ast",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    }
+  ]
+}

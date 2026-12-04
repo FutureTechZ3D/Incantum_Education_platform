@@ -1,0 +1,23 @@
+{
+  "topic_path": "01_Computer_Science/04_Software_Engineering_Web_Cloud/02_Backend_and_APIs/01_FastAPI_Python",
+  "domain": "01_Computer_Science",
+  "subject": "04_Software_Engineering_Web_Cloud",
+  "topic": "02_Backend_and_APIs",
+  "subtopic": "01_FastAPI_Python",
+  "languages": [
+    "en",
+    "ta"
+  ],
+  "status": "initialized",
+  "artifacts": {
+    "lessons_count": 0,
+    "code_examples_count": 0,
+    "equations_count": 0,
+    "diagrams_count": 0,
+    "questions_count": 0,
+    "video_transcripts_count": 0,
+    "instagram_notes_count": 0,
+    "visual_prompts_count": 0
+  },
+  "created_at": "2026-12-04T08:05:31.038513+00:00"
+}

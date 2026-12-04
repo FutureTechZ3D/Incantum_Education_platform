@@ -1,0 +1,33 @@
+# Secrets & Environment
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Python & Node
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+dist/
+build/
+
+# Large Raw Media, Temp Staging & Bulk Crawls (Text-First & Governance Rule)
+Images content/
+864352479_18123416395947921_5769950505715577133_n.jpg
+data/tmp_staging/*
+!data/tmp_staging/.gitkeep
+data/01_raw_metadata/*
+!data/01_raw_metadata/.gitkeep
+data/02_raw_permitted_files/*
+!data/02_raw_permitted_files/.gitkeep
+data/99_quarantine/*
+!data/99_quarantine/.gitkeep
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

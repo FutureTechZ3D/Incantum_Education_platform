@@ -1,0 +1,23 @@
+{
+  "topic_path": "02_Mathematics/01_Core_Mathematics/04_Trigonometry",
+  "domain": "02_Mathematics",
+  "subject": "01_Core_Mathematics",
+  "topic": "04_Trigonometry",
+  "subtopic": "04_Trigonometry",
+  "languages": [
+    "en",
+    "ta"
+  ],
+  "status": "initialized",
+  "artifacts": {
+    "lessons_count": 0,
+    "code_examples_count": 0,
+    "equations_count": 0,
+    "diagrams_count": 0,
+    "questions_count": 0,
+    "video_transcripts_count": 0,
+    "instagram_notes_count": 0,
+    "visual_prompts_count": 0
+  },
+  "created_at": "2026-12-04T08:05:31.058280+00:00"
+}

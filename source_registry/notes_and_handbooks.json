@@ -1,0 +1,126 @@
+{
+  "manifest_version": "1.0.0",
+  "category": "notes_docs",
+  "source_file": "notes link.md",
+  "generated_at": "2026-12-04T08:06:17.269467+00:00",
+  "record_count": 4,
+  "duplicates_removed": 3,
+  "records": [
+    {
+      "source_id": "SRC-NOTE-7FB96C0F5580",
+      "source_file": "notes link.md",
+      "category": "notes_docs",
+      "source_type": "notes",
+      "domain": "harvest-english-1be.notion.site",
+      "canonical_url": "https://harvest-english-1be.notion.site/8",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "notion_or_html",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-NOTE-F1C54F60A50F",
+      "source_file": "notes link.md",
+      "category": "notes_docs",
+      "source_type": "notes",
+      "domain": "harvest-english-1be.notion.site",
+      "canonical_url": "https://harvest-english-1be.notion.site/",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "notion_or_html",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-NOTE-C508C87F0D4E",
+      "source_file": "notes link.md",
+      "category": "notes_docs",
+      "source_type": "notes",
+      "domain": "freecodecamp.org",
+      "canonical_url": "https://www.freecodecamp.org/news/top-frameworks-for-game-developers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "notion_or_html",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-NOTE-2F80F8A4E85B",
+      "source_file": "notes link.md",
+      "category": "notes_docs",
+      "source_type": "notes",
+      "domain": "harvest-english-1be.notion.site",
+      "canonical_url": "https://harvest-english-1be.notion.site/Mastering-Aptitude-for-Interviews-The-Ultimate-Guide-1b0474fce16680caa884f5308c187333",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "notion_or_html",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": false,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    }
+  ]
+}

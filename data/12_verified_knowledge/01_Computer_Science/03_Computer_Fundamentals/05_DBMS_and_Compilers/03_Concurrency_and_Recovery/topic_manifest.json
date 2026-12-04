@@ -1,0 +1,23 @@
+{
+  "topic_path": "01_Computer_Science/03_Computer_Fundamentals/05_DBMS_and_Compilers/03_Concurrency_and_Recovery",
+  "domain": "01_Computer_Science",
+  "subject": "03_Computer_Fundamentals",
+  "topic": "05_DBMS_and_Compilers",
+  "subtopic": "03_Concurrency_and_Recovery",
+  "languages": [
+    "en",
+    "ta"
+  ],
+  "status": "initialized",
+  "artifacts": {
+    "lessons_count": 0,
+    "code_examples_count": 0,
+    "equations_count": 0,
+    "diagrams_count": 0,
+    "questions_count": 0,
+    "video_transcripts_count": 0,
+    "instagram_notes_count": 0,
+    "visual_prompts_count": 0
+  },
+  "created_at": "2026-12-04T08:05:31.035516+00:00"
+}

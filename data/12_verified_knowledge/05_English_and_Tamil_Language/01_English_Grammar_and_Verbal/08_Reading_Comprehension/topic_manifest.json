@@ -1,0 +1,23 @@
+{
+  "topic_path": "05_English_and_Tamil_Language/01_English_Grammar_and_Verbal/08_Reading_Comprehension",
+  "domain": "05_English_and_Tamil_Language",
+  "subject": "01_English_Grammar_and_Verbal",
+  "topic": "08_Reading_Comprehension",
+  "subtopic": "08_Reading_Comprehension",
+  "languages": [
+    "en",
+    "ta"
+  ],
+  "status": "initialized",
+  "artifacts": {
+    "lessons_count": 0,
+    "code_examples_count": 0,
+    "equations_count": 0,
+    "diagrams_count": 0,
+    "questions_count": 0,
+    "video_transcripts_count": 0,
+    "instagram_notes_count": 0,
+    "visual_prompts_count": 0
+  },
+  "created_at": "2026-12-04T08:05:31.094011+00:00"
+}

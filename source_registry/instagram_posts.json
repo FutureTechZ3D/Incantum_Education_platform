@@ -1,0 +1,2823 @@
+{
+  "manifest_version": "1.0.0",
+  "category": "instagram_education",
+  "source_file": "instagram img.md",
+  "generated_at": "2026-12-04T08:06:17.269467+00:00",
+  "record_count": 97,
+  "duplicates_removed": 1,
+  "records": [
+    {
+      "source_id": "SRC-INST-F6F0F85868CA",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/thewhitehatguy/p/DfjzbO-kjTQ",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-C1BA6D740E26",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/thewhitehatguy/p/Dey15oHkn3L",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-E61A8D218111",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/thewhitehatguy/p/DdxjK8bEpY6",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-304985FE0A86",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/thewhitehatguy/reel/DdGtYd2yJ4N",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-8A10F71F94EC",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/ec__create/p/DfyLg3wGPh0",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-033A5121132F",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/ec__create/p/De3HvtLD-xo",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-5B21CBB34A79",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/ec__create/p/DfUkxgHD2kV",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-74567C2090F1",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/ec__create/p/Dgcvb3DmHEv",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-0D0617E176D6",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/ec__create/p/Dfcetn2D2yc",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-37400205E54B",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/ec__create/p/DftB-mVD9KI",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-C9840F066858",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/ec__create/p/DfOIgt9j1Gt",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-EBA10E8F05A4",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/ec__create/p/DeMb8MTD0o_",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-2F2B35703D68",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/ec__create/p/DdY_hwfj5OA",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-B7307DDED238",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/ec__create/p/DdF5GUhj8QU",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-0A535EDCA250",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/ec__create/p/Dc2orASDy8F",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-DB647786001A",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/ec__create/p/Dcvn8MWD5fQ",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-3516D0CD4212",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/ec__create/p/DcpTjIbD3dE",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-CE65E3DBDA08",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/ec__create/p/Dch1GYjD0TZ",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-C55A5F9611DF",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/ec__create/p/DcgKMidD16i",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-15DAF45EFEFD",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/ec__create/p/DcSooNFD6W1",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-3098F6FFC9BA",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/ec__create/p/Da-TJf8D6B0",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-355DA0D8C7B2",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/ec__create/p/Db8QcMMD9kU",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-F84B54EA3C0C",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/ec__create/p/Dbx4gfRj8yM",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-9A00D3506EFD",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/ec__create/p/DbqNTBTD-ya",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-B46CE6F19B4A",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DgeYptqAPzI",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-E7B6ADEDC0C8",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DgcPI7lgPfN",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-06515BD765AB",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DgPJe7bADZO",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-5AEA2A88F29F",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DgK21PNgLcl",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-0C54DDE4A69A",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DgFYjLcgHcj",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-FF336A7BC632",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DgFD_roAEJx",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-7D63BF651F86",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DgCzzfYgFBA",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-BECA91AD1D94",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/Df86Oj9jDNW",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-32D76A0BE0A3",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/Df6cMb6mgZB",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-CF5011B1017F",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/Df7FZhJgIFL",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-95F98B27C800",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/Df4gnm1AIGE",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-2236BB65D042",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/Df4MCVOgMEr",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-3A2006CB8857",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/Df3wlPHmn5W",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-3DAC6F5A61DA",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DfwxpWzGi78",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-6C15AB743416",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DfrUBsGAHAP",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-87F7EADAC5C0",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DfpD6AQgLvl",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-3F7343E580AC",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DfovORrAGWy",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-006EE659E0CC",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DflvDKDGu9I",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-90DCAA2CC754",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DfmK20fALZs",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-FB15125CEB7B",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/Dfjlq05gE1-",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-E099D8753EAC",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DfhVw5uAF7M",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-C46C8246F52B",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/Dfbfn1HAEbw",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-0737A46CB287",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DfWR-LSmqTe",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-2605E0DF4C55",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DfUdztJgOBa",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-53FD8CE43387",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DfUI4RqjCfZ",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-458D20319619",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DfTtcCXDLuC",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-EC9AD84378DC",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DfRkD66AHYN",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-A05DD1DEA1D5",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DfO_SvwAKXE",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-99C30527CBD5",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DfGu23Tmj0b",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-9F29E62ACF86",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DfEzBYYmtPz",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-34311578464B",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/De9En5lgHMD",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-2ABC9B83CADB",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/De6f3b_Gs39",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-41B65435790B",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/De3RtRLmvdf",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-CB9A5EC2B65E",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/De1IhiVGiT0",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-2F6D16A41106",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DevjodTGgZW",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-BB474337183C",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DetYFr8gOgW",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-ECD1E2AE10D0",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DeoVBXomp6D",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-704ECBC3111F",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DeeEXvemgtG",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-C06D4FB754D6",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DeYeZaCAFQM",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-080FDF0F810D",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DeWV765AO6n",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-3A3A06407FFD",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DeUHsn6mpDu",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-28ACBEEF1E4C",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DeTVljtGuW4",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-CC3753BDA3F7",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DeT0wGvms1G",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-A5E2D59A4552",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DeJErfcgJBH",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-6AAC2B1F7869",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DeBT_9tAGh8",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-1EB6E7978BFC",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/Dd-oUFRjNVl",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-8225AA605041",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/Dd3VXLUgEBE",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-C10E6A342C3A",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/Dd0cD1fgFS8",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-9CB8C1496364",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DdvPUlmDKLc",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-97E37B08BDC2",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DdtNrPIAPlX",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-874B99359B92",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DdqMHAwAAHR",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-83FA0A3A51EA",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/Ddn_bB-AD0f",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-AEBD9F39F097",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DdnkD5rgG8L",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-F6C6BF01721E",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DdYG6J0gIM_",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-6D661FE096B7",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DdIqxujmq31",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-64E02A2007D5",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/Dc3bgu2mjdN",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-4B6FEAA63750",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DcTmQuamsNW",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-FE5140E18B9A",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/DcLcTISgCTl",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-5D977C19B2CA",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia/p/Db8OFF1mgEo",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-1BF45D125C77",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/devnest.code/p/DgMG5OdoCFG",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-DF8C7127B4E6",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/devnest.code/p/DgJgy09EokL",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-F9A260DF38AF",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/devnest.code/p/DgB9SDNIPSD",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-6E81FFC37B4C",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/devnest.code/p/Df8qVq5IPO2",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-3D611BBDC3A7",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/devnest.code/p/DfqqySuoLXA",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-5595D9BA2FFE",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/devnest.code/p/DfUhj6tEr6L",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-A29F80B44460",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/devnest.code/p/DeqWziiIIlV",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-81408CD01E8C",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/devnest.code/p/Dd_FXktoBZu",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-5BB348FE8125",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/devnest.code/p/DdRCdCJku0U",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-A2C75D525F2C",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/thespark_education/p/DgUXXvNEg0b",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-EDFD15B763AF",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/thespark_education/p/Dge-JHsEud2",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-F31B3E3D2EB7",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/thespark_education/p/DgRk4DnkiFc",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-F2926E1748AD",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/thespark_education",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-INST-E2E1BB315083",
+      "source_file": "instagram img.md",
+      "category": "instagram_education",
+      "source_type": "instagram",
+      "domain": "instagram.com",
+      "canonical_url": "https://www.instagram.com/frontlinesmedia",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "instagram_slide_ocr",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    }
+  ]
+}

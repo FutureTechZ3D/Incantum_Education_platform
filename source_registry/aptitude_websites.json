@@ -1,0 +1,2910 @@
+{
+  "manifest_version": "1.0.0",
+  "category": "aptitude_reasoning",
+  "source_file": "aptitude websites.md",
+  "generated_at": "2026-12-04T08:06:17.269467+00:00",
+  "record_count": 100,
+  "duplicates_removed": 9,
+  "records": [
+    {
+      "source_id": "SRC-APTI-D6B34EDD39F2",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-3D533D2F0A33",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/aptitude/questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-6B86DC639CA6",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/data-interpretation/questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-35246D1DCF3E",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/verbal-ability/questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-86ABB2343897",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/logical-reasoning/questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-7984C2CAF767",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/verbal-reasoning/questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-4336A2E88B33",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/non-verbal-reasoning/questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-2F1860667384",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/online-test/categories",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-304BF40CB31B",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/current-affairs/questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-B3197B2C7A22",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/general-knowledge/questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-13113C942530",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/hr-interview/questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-E1601C1AA8F8",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/placement-papers/companies",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-380B1A7F4D15",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/group-discussion/topics-with-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-B691D70DF505",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/technical/interview-questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-9AB329DFDA58",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/mechanical-engineering/questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-AD7DB9F978E9",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/civil-engineering/questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-19839ADB13CC",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/electronics-and-communication-engineering/questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-8D04FB1B22DF",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/electrical-engineering/questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-DE7E1ACC8BC5",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/computer-science/questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-E6769C3AADF0",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/c-programming/questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-716355CB24B5",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/cpp-programming/questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-BC9CD9E59BA2",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/c-sharp-programming/questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-755AF96F3E1D",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/java-programming/questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-DE5910660C31",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/database/questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-984123D7C4A7",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/networking/questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-9BE380EBEA31",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/microbiology/questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-11C94F493B66",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/biochemistry/questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-1665CF0C0341",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/biotechnology/questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-9AE44926FFCF",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/biochemical-engineering/questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-783E4D04CB68",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/puzzles/number-puzzles",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-3DE59C358BC3",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "indiabix.com",
+      "canonical_url": "https://www.indiabix.com/puzzles/sudoku",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-B7220B55EB5E",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-094AC832A0F5",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-arithmetic-ability",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-E02B4BB9627F",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-competitive-english",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-54E6365062E7",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-general-knowledge",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-98CAE99ED464",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-data-interpretation",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-CC62070404F5",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/daily-current-affairs",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-99DC5ECFB647",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-competitive-reasoning",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-D62B00810ABB",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-computer-fundamentals",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-0F6530BA48C5",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-banking-awareness",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-B5BA1D610CF6",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-non-verbal-reasoning",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-4DBE60B4DF94",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-general-science",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-618F2DDFD275",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-state-gk",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-F38E1661FE6A",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-geography",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-88CC1A7A96F5",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-chemistry-gk-chapter-wise",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-76E1A9FD987A",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/general-knowledge/practice-mcq-question-on-environmental-science",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-829421AB1A7C",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-history",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-F8DA470A1AB2",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-physics-gk-chapter-wise",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-5E6442562C10",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-biology-gk-chapter-wise",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-855972BD84A2",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/ssc-exams",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-6234C7AB944E",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/ssc-chsl",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-D94AECE7196D",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/railway-exams",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-9CD3C35D4328",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/rrb-group-d",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-6E81065C4657",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/rrb-technician",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-BAAC30DAA52E",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/ssc-cgl",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-0370B6BF5432",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/ssc-mts",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-D9FB710CFC32",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/rrb-ntpc-graduate",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-602C95567A94",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/rrb-alp",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-E6D62E2B6687",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/rrb-section-controller",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-6DDE1545D747",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-database",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-10EFB76FE463",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-c-program",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-369974C4B85A",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-java-program",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-2B4E38D5E230",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-javascript",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-5C8195973F85",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/computer-science/practice-mcq-question-on-machine-learning",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-0285036FBD64",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-networking",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-67A4F715FD7F",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-sql",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-679B28C030B7",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-c-plus-plus-programming",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-7E781BBC4D95",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-python-program",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-528A448B8551",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-data-science",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-AB058B328D30",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/computer-science/practice-mcq-question-on-cloud-computing",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-CA492E873F14",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-computer-science",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-0C67BB946F7E",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-mechanical-engineering",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-410539FF84FD",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-electrical-engineering",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-D8D944BEC876",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-automobile-engineering",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-D6A7D1D7C6C8",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-mining-engineering",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-4DF1251E2E02",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-engineering-physics",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-5FDE613170E0",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-electronics-and-communications-engineering",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-75442B430CEA",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-civil-engineering",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-54917D713ECC",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-chemical-engineering",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-1B4251B913B5",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-biotechnology-engineering",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-1E05588CC916",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-engineering-maths",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-0779A18D143D",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-engineering-chemistry",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-39D1FE28E2E3",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-commerce",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-56EBCCA3C9E7",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-law",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-0CE5CB0B14BD",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-sociology",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-9FBB6058F10B",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-psychology",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-8BB0CCDE4678",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-pharmacy",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-8B62CAE606AA",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-philosophy",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-BC7C9E8164BA",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-management",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-360316900DF8",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-agriculture",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-22FC3EC60AEF",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-political-science",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-BFEB3F9C0BA8",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-home-science",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-508591EAA9DA",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/mcq-question-on-mass-communication-and-journalism",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-B0E74538D13F",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/current-affairs/download",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-EA137109226D",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/current-affairs/month-wise",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-34B98D7C94FC",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/interview/hr-interview-questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-BF49EE65B6DB",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "examveda.com",
+      "canonical_url": "https://www.examveda.com/interview/technical-interview-questions-and-answers",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-9F4045632F8C",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "testbook.com",
+      "canonical_url": "https://testbook.com/",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-163A2DA6AFDE",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "testbook.com",
+      "canonical_url": "https://testbook.com/prep/blog/strength-of-materials-formulas",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    },
+    {
+      "source_id": "SRC-APTI-998084FE32B4",
+      "source_file": "aptitude websites.md",
+      "category": "aptitude_reasoning",
+      "source_type": "website",
+      "domain": "prepinsta.com",
+      "canonical_url": "https://prepinsta.com/",
+      "supported_languages": [
+        "en"
+      ],
+      "extraction_profile": "html_mcq",
+      "permission_scope": "manual_review",
+      "permissions_10way": {
+        "allow_access": false,
+        "allow_download": false,
+        "allow_text_extraction": false,
+        "allow_image_processing": false,
+        "allow_transcript_processing": false,
+        "allow_storage": false,
+        "allow_publication": false,
+        "allow_rag_indexing": false,
+        "allow_model_training": false,
+        "allow_redistribution": false
+      },
+      "visual_prompt_conversion": true,
+      "original_media_retained": false,
+      "status": "registered",
+      "registered_at": "2026-12-04T08:06:17.269467+00:00"
+    }
+  ]
+}
